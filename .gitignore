@@ -1,8 +1,24 @@
-# 실행 파일
+# build artifacts
 *.exe
+*.o
+*.obj
+*.out
 
-# 데이터베이스
+# databases
 *.db
+*.sqlite
+*.sqlite3
 
-# VS Code 설정
+# python cache
+__pycache__/
+*.pyc
+
+# env / secrets
+.env
+
+# vscode
 .vscode/
+
+# Java
+*.class
+
